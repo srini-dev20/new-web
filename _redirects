@@ -1,0 +1,11 @@
+# Keep old bookmarks pointing to the portfolio directory.
+/work.html                 /work/                         301
+/work                      /work/                         301
+/work/project-one.html     /work/                         301
+/work/project-two.html     /work/                         301
+/work/project-one          /work/                         301
+/work/project-two          /work/                         301
+
+# The demo pages use relative asset paths.
+/work/rafterfield-roofing  /work/rafterfield-roofing/     301
+/work/still-acre-studio    /work/still-acre-studio/       301

@@ -1,0 +1,578 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <!-- Demo safeguard: the browser blocks every form submission and every script-initiated network request. -->
+  <meta http-equiv="Content-Security-Policy" content="form-action 'none'; connect-src 'none'; object-src 'none'; base-uri 'none'">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Rafterfield Roofing Co. — Roof Inspections &amp; Estimates in Dallas–Fort Worth (Concept)</title>
+  <meta name="description" content="Concept demonstration: a landing page for a fictional residential roofing contractor serving Dallas–Fort Worth. Request a roof inspection or estimate.">
+  <!-- Concept site: keep it out of search results so it is never mistaken for a real business. -->
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="theme-color" content="#1c2326">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+
+  <link rel="stylesheet" href="css/styles.css">
+  <script src="js/main.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <!-- Logo shapes, defined once and reused in the header and footer. -->
+  <svg class="svg-defs" aria-hidden="true" focusable="false">
+    <defs>
+      <g id="brand-mark">
+        <path d="M2 20 L20 6 L38 20" fill="none" stroke="currentColor" stroke-width="4"/>
+        <path d="M9 26 H31" stroke="currentColor" stroke-width="3"/>
+      </g>
+    </defs>
+  </svg>
+
+  <aside class="concept-bar" aria-label="Concept disclosure">
+    <div class="container concept-bar__inner" role="note">
+      <span class="concept-bar__tag">Concept demo</span>
+      <span>Rafterfield Roofing Co. is a fictional business. Nothing you enter on this page is sent or stored.</span>
+      <a href="/work/">Back to Prashq&rsquo;s work</a>
+    </div>
+  </aside>
+
+  <header class="site-header">
+    <div class="container site-header__inner">
+      <a class="brand" href="#top" aria-label="Rafterfield Roofing Co., back to top">
+        <svg class="brand__mark" viewBox="0 0 40 32" aria-hidden="true" focusable="false"><use href="#brand-mark"/></svg>
+        <span class="brand__text">
+          <span class="brand__name">Rafterfield</span>
+          <span class="brand__sub">Roofing Co.</span>
+        </span>
+      </a>
+
+      <nav class="site-nav" aria-label="Primary">
+        <ul>
+          <li><a href="#services">Services</a></li>
+          <li><a href="#process">Process</a></li>
+          <li><a href="#areas">Service areas</a></li>
+          <li><a href="#faq">FAQ</a></li>
+        </ul>
+      </nav>
+
+      <div class="site-header__actions">
+        <a class="header-phone" href="tel:+12145550147">
+          <span class="header-phone__label">Call</span>
+          (214) 555-0147
+        </a>
+        <a class="btn btn--primary btn--sm header-cta" href="#estimate"><span>Book<span class="hide-sm"> an</span> inspection</span></a>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- HERO -->
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="container hero__grid">
+        <div class="hero__copy">
+          <p class="eyebrow">Residential roofing · Dallas–Fort Worth</p>
+          <h1 id="hero-title" class="hero__title">Know what’s on your roof <span class="hero__title-accent">before the next storm does.</span></h1>
+          <p class="hero__lede">Book an inspection and you’ll get photos of what we found, a plain-English explanation and a written, itemized estimate, whether the answer is a repair, a replacement or nothing at all.</p>
+
+          <div class="hero__actions">
+            <a class="btn btn--primary btn--lg" href="#estimate">Request an inspection <span aria-hidden="true">→</span></a>
+            <a class="btn btn--ghost btn--lg" href="#process">See how it works</a>
+          </div>
+
+          <ul class="hero__points" aria-label="What every inspection includes">
+            <li>Photo report of every slope</li>
+            <li>Written, line-by-line estimate</li>
+            <li>No pressure to book work</li>
+          </ul>
+        </div>
+
+        <figure class="hero__figure">
+          <svg class="roof-drawing" viewBox="0 0 520 420" role="img" aria-labelledby="drawing-title drawing-desc">
+            <title id="drawing-title">Roof cross-section drawing</title>
+            <desc id="drawing-desc">A technical-style drawing of a gable roof at a 6 in 12 pitch, with callouts for the ridge vent, chimney flashing, a hail impact check point and the drip edge: the areas an inspection covers.</desc>
+            <defs>
+              <pattern id="grid" width="20" height="20" patternUnits="userSpaceOnUse">
+                <path d="M20 0 H0 V20" fill="none" class="d-grid" />
+              </pattern>
+              <pattern id="hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+                <line x1="0" y1="0" x2="0" y2="8" class="d-hatch" />
+              </pattern>
+            </defs>
+
+            <rect x="0" y="0" width="520" height="420" fill="url(#grid)" />
+
+            <!-- ground -->
+            <line x1="20" y1="360" x2="500" y2="360" class="d-line d-line--heavy" />
+            <!-- walls -->
+            <line x1="104" y1="244" x2="104" y2="360" class="d-line" />
+            <line x1="416" y1="244" x2="416" y2="360" class="d-line" />
+            <!-- windows -->
+            <rect x="140" y="282" width="44" height="50" class="d-line" fill="none" />
+            <line x1="162" y1="282" x2="162" y2="332" class="d-thin" />
+            <rect x="336" y="282" width="44" height="50" class="d-line" fill="none" />
+            <line x1="358" y1="282" x2="358" y2="332" class="d-thin" />
+            <!-- door -->
+            <rect x="240" y="292" width="40" height="68" class="d-line" fill="none" />
+
+            <!-- decking (hatched band under shingles) -->
+            <polygon points="60,262 260,162 460,262 460,252 260,152 60,252" fill="url(#hatch)" class="d-line" />
+            <!-- shingle layer -->
+            <polygon points="60,252 260,152 460,252 460,244 260,144 60,244" class="d-shingle" />
+
+            <!-- attic rafters/joist -->
+            <line x1="104" y1="244" x2="416" y2="244" class="d-thin d-dash" />
+
+            <!-- chimney -->
+            <polygon points="196,184 196,112 224,112 224,170" class="d-fill-paper d-line" />
+            <line x1="190" y1="112" x2="230" y2="112" class="d-line d-line--heavy" />
+            <!-- flashing -->
+            <polyline points="188,190 196,186 196,176" class="d-accent-line" />
+            <polyline points="224,166 232,166 236,166" class="d-accent-line" />
+
+            <!-- ridge vent -->
+            <rect x="246" y="134" width="28" height="10" class="d-fill-ink" />
+
+            <!-- hail impact check -->
+            <circle cx="132" cy="210" r="15" class="d-accent-line d-dash" fill="none" />
+            <circle cx="132" cy="210" r="3" class="d-fill-accent" />
+
+            <!-- drip edge -->
+            <polyline points="60,244 56,246 56,256" class="d-accent-line" />
+
+            <!-- pitch indicator -->
+            <g class="d-pitch">
+              <polyline points="350,173 410,173 410,203" class="d-thin" fill="none" />
+              <text x="380" y="166" text-anchor="middle" class="d-label">12</text>
+              <text x="418" y="193" class="d-label">6</text>
+            </g>
+
+            <!-- callouts -->
+            <g class="d-callout">
+              <polyline points="260,134 260,72 300,72" class="d-thin" fill="none" />
+              <text x="306" y="76" class="d-label">RIDGE VENT</text>
+            </g>
+            <g class="d-callout">
+              <polyline points="188,150 120,150 120,112 72,112" class="d-thin" fill="none" />
+              <text x="20" y="104" class="d-label">FLASHING</text>
+            </g>
+            <g class="d-callout">
+              <polyline points="117,212 40,212 40,184" class="d-thin" fill="none" />
+              <text x="20" y="176" class="d-label">HAIL CHECK</text>
+            </g>
+            <g class="d-callout">
+              <polyline points="56,258 56,282" class="d-thin" fill="none" />
+              <text x="20" y="302" class="d-label"><tspan x="20">DRIP</tspan> <tspan x="20" dy="1.2em">EDGE</tspan></text>
+            </g>
+            <g class="d-callout">
+              <text x="260" y="226" class="d-label" text-anchor="middle">ATTIC</text>
+            </g>
+
+            <!-- title block -->
+            <g class="d-titleblock">
+              <rect x="240" y="372" width="260" height="36" fill="none" class="d-thin" />
+              <line x1="376" y1="372" x2="376" y2="408" class="d-thin" />
+              <text x="248" y="395" class="d-label">PITCH 6:12</text>
+              <text x="386" y="395" class="d-label">SECTION A</text>
+            </g>
+          </svg>
+          <figcaption class="hero__caption">What we look at: ridge, flashing, shingle surface, edges and attic ventilation.</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- WEATHER CONTEXT -->
+    <section class="weather" aria-labelledby="weather-title">
+      <div class="container">
+        <div class="section-head section-head--inverse">
+          <p class="section-index"><span>01</span> North Texas conditions</p>
+          <h2 id="weather-title" class="section-title">North Texas weather is hard on roofs. A lot of the damage can’t be seen from the yard.</h2>
+        </div>
+        <div class="weather__grid">
+          <article class="weather__item">
+            <h3>Hail</h3>
+            <p>Spring storms can bruise shingles and knock loose the protective granules. The roof may not leak for months, which is why damage often goes unnoticed until it’s harder to document.</p>
+          </article>
+          <article class="weather__item">
+            <h3>Wind</h3>
+            <p>Strong gusts can lift shingle edges and break the adhesive seal that holds them flat. Lifted shingles are more likely to tear off in the next storm.</p>
+          </article>
+          <article class="weather__item">
+            <h3>Heat</h3>
+            <p>Long, hot summers bake roofing materials from above and the attic from below. Poor ventilation speeds up wear and raises cooling costs.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- SERVICES -->
+    <section class="services section" id="services" aria-labelledby="services-title">
+      <div class="container">
+        <div class="section-head">
+          <p class="section-index"><span>02</span> Services</p>
+          <h2 id="services-title" class="section-title">From a single missing shingle to a full replacement.</h2>
+          <p class="section-intro">Every job starts with the same inspection, so a recommendation is always based on what’s actually up there.</p>
+        </div>
+
+        <ol class="service-list">
+          <li class="service">
+            <span class="service__num" aria-hidden="true">A</span>
+            <div class="service__body">
+              <h3 class="service__title">Roof inspection</h3>
+              <p>A hands-on check of the roof surface, flashing, vents, edges and, where accessible, the attic. You receive a photo report and an honest assessment.</p>
+              <a class="service__link" href="#estimate" data-service="inspection">Request an inspection<span class="visually-hidden"> for roof inspection</span> <span aria-hidden="true">→</span></a>
+            </div>
+          </li>
+          <li class="service">
+            <span class="service__num" aria-hidden="true">B</span>
+            <div class="service__body">
+              <h3 class="service__title">Hail &amp; storm damage assessment</h3>
+              <p>Slope-by-slope documentation of impacts, creased shingles and damaged metal, organized so you can share it with your insurance company.</p>
+              <a class="service__link" href="#estimate" data-service="storm">Ask about this<span class="visually-hidden"> for storm damage assessment</span> <span aria-hidden="true">→</span></a>
+            </div>
+          </li>
+          <li class="service">
+            <span class="service__num" aria-hidden="true">C</span>
+            <div class="service__body">
+              <h3 class="service__title">Leak repair</h3>
+              <p>We trace leaks to their source, often flashing, pipe boots or valleys rather than the spot where water appears on the ceiling, and repair them.</p>
+              <a class="service__link" href="#estimate" data-service="repair">Ask about this<span class="visually-hidden"> for leak repair</span> <span aria-hidden="true">→</span></a>
+            </div>
+          </li>
+          <li class="service">
+            <span class="service__num" aria-hidden="true">D</span>
+            <div class="service__body">
+              <h3 class="service__title">Roof replacement</h3>
+              <p>Full tear-off, decking inspection, new underlayment, flashing and shingles, with a magnetic sweep for nails at the end of the job.</p>
+              <a class="service__link" href="#estimate" data-service="replacement">Ask about this<span class="visually-hidden"> for roof replacement</span> <span aria-hidden="true">→</span></a>
+            </div>
+          </li>
+          <li class="service">
+            <span class="service__num" aria-hidden="true">E</span>
+            <div class="service__body">
+              <h3 class="service__title">Impact-resistant upgrades</h3>
+              <p>Shingles rated for impact resistance hold up better to hail. Some insurers offer premium discounts for them, so it’s worth asking your agent.</p>
+              <a class="service__link" href="#estimate" data-service="impact">Ask about this<span class="visually-hidden"> for impact-resistant upgrades</span> <span aria-hidden="true">→</span></a>
+            </div>
+          </li>
+          <li class="service">
+            <span class="service__num" aria-hidden="true">F</span>
+            <div class="service__body">
+              <h3 class="service__title">Attic ventilation</h3>
+              <p>Balancing intake and exhaust vents helps your roof last longer and keeps attic heat from working against your air conditioning.</p>
+              <a class="service__link" href="#estimate" data-service="ventilation">Ask about this<span class="visually-hidden"> for attic ventilation</span> <span aria-hidden="true">→</span></a>
+            </div>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- PROCESS -->
+    <section class="process section section--alt" id="process" aria-labelledby="process-title">
+      <div class="container process__grid">
+        <div>
+          <div class="section-head">
+            <p class="section-index"><span>03</span> Process</p>
+            <h2 id="process-title" class="section-title">Four steps. No surprises.</h2>
+          </div>
+
+          <ol class="steps">
+            <li class="step">
+              <span class="step__num" aria-hidden="true">01</span>
+              <div>
+                <h3 class="step__title">You request an inspection</h3>
+                <p>Use the form or call. We confirm a time that works for you.</p>
+              </div>
+            </li>
+            <li class="step">
+              <span class="step__num" aria-hidden="true">02</span>
+              <div>
+                <h3 class="step__title">We inspect the roof</h3>
+                <p>We check the surface, flashing, vents and edges, and the attic if you’d like. You don’t need to be home for an exterior-only inspection.</p>
+              </div>
+            </li>
+            <li class="step">
+              <span class="step__num" aria-hidden="true">03</span>
+              <div>
+                <h3 class="step__title">You get photos and a written estimate</h3>
+                <p>We explain what we found in plain English and give you an itemized price for any work we recommend.</p>
+              </div>
+            </li>
+            <li class="step">
+              <span class="step__num" aria-hidden="true">04</span>
+              <div>
+                <h3 class="step__title">Work is scheduled and checked</h3>
+                <p>If you decide to go ahead, we agree a date, do the work and walk the finished job with you.</p>
+              </div>
+            </li>
+          </ol>
+        </div>
+
+        <aside class="spec-sheet" aria-labelledby="spec-title">
+          <div class="spec-sheet__head">
+            <p class="spec-sheet__kicker">Sample layout</p>
+            <h3 id="spec-title" class="spec-sheet__title">What a written estimate covers</h3>
+          </div>
+          <dl class="spec-sheet__rows">
+            <div><dt>Tear-off &amp; disposal</dt><dd>Existing layers removed</dd></div>
+            <div><dt>Decking</dt><dd>Inspected; damaged sheets priced per sheet</dd></div>
+            <div><dt>Underlayment</dt><dd>Type named on estimate</dd></div>
+            <div><dt>Valleys &amp; penetrations</dt><dd>Leak barrier and flashing</dd></div>
+            <div><dt>Drip edge</dt><dd>Along eaves and rakes</dd></div>
+            <div><dt>Ventilation</dt><dd>Intake and exhaust plan</dd></div>
+            <div><dt>Shingles</dt><dd>Manufacturer, product line, color</dd></div>
+            <div><dt>Cleanup</dt><dd>Debris removal and magnetic nail sweep</dd></div>
+            <div><dt>Warranty</dt><dd>Material and workmanship terms in writing</dd></div>
+          </dl>
+          <p class="spec-sheet__note">Illustrative only. Line items depend on the roof.</p>
+        </aside>
+      </div>
+    </section>
+
+    <!-- AREAS -->
+    <section class="areas section" id="areas" aria-labelledby="areas-title">
+      <div class="container">
+        <div class="section-head">
+          <p class="section-index"><span>04</span> Service areas</p>
+          <h2 id="areas-title" class="section-title">Serving homeowners across the Metroplex.</h2>
+          <p class="section-intro">Don’t see your city? Ask anyway. If you’re outside our area, we’ll tell you up front.</p>
+        </div>
+
+        <div class="areas__grid">
+          <div class="area">
+            <h3 class="area__title">Dallas &amp; east</h3>
+            <ul>
+              <li>Dallas</li><li>Richardson</li><li>Garland</li><li>Mesquite</li><li>Rowlett</li><li>Rockwall</li>
+            </ul>
+          </div>
+          <div class="area">
+            <h3 class="area__title">Mid-Cities</h3>
+            <ul>
+              <li>Arlington</li><li>Grand Prairie</li><li>Irving</li><li>Euless</li><li>Bedford</li><li>Grapevine</li>
+            </ul>
+          </div>
+          <div class="area">
+            <h3 class="area__title">Fort Worth &amp; west</h3>
+            <ul>
+              <li>Fort Worth</li><li>Keller</li><li>Southlake</li><li>North Richland Hills</li><li>Mansfield</li><li>Burleson</li>
+            </ul>
+          </div>
+          <div class="area">
+            <h3 class="area__title">North</h3>
+            <ul>
+              <li>Plano</li><li>Frisco</li><li>McKinney</li><li>Allen</li><li>Carrollton</li><li>Lewisville</li><li>Flower Mound</li><li>Denton</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="faq section section--alt" id="faq" aria-labelledby="faq-title">
+      <div class="container faq__grid">
+        <div class="section-head">
+          <p class="section-index"><span>05</span> FAQ</p>
+          <h2 id="faq-title" class="section-title">Straight answers.</h2>
+          <p class="section-intro">Something not covered here? Add it to your request and we’ll answer it.</p>
+        </div>
+
+        <div class="faq__list">
+          <details class="faq__item">
+            <summary>What happens during an inspection?</summary>
+            <div class="faq__answer">
+              <p>We walk the roof (or use a ladder and close-up photos where walking isn’t safe) and check the shingle surface, flashing around chimneys and walls, pipe boots, vents, valleys and edges. If you’d like, we also look in the attic for signs of leaks and ventilation problems. Afterwards, you get the photos and our assessment.</p>
+            </div>
+          </details>
+          <details class="faq__item">
+            <summary>Do I need to be home?</summary>
+            <div class="faq__answer">
+              <p>Not for an exterior inspection, as long as we can safely reach the roof. For an attic check, someone needs to let us in.</p>
+            </div>
+          </details>
+          <details class="faq__item">
+            <summary>How can I tell if my roof has hail damage?</summary>
+            <div class="faq__answer">
+              <p>Often you can’t from the ground. Signs worth noting include dents in gutters, downspouts or AC units, granules collecting at downspout outlets, and dented soft metal such as vents. Any of those is a good reason to have the roof itself checked.</p>
+            </div>
+          </details>
+          <details class="faq__item">
+            <summary>Can you handle my insurance claim?</summary>
+            <div class="faq__answer">
+              <p>We can document damage thoroughly and meet your adjuster on site to point out what we found. In Texas, roofing contractors aren’t allowed to act as public adjusters or negotiate a claim on your behalf, so the claim itself stays between you and your insurer.</p>
+            </div>
+          </details>
+          <details class="faq__item">
+            <summary>Will you cover or waive my insurance deductible?</summary>
+            <div class="faq__answer">
+              <p>No. Texas law prohibits contractors from waiving, absorbing or rebating a homeowner’s insurance deductible. Be cautious of anyone who offers to.</p>
+            </div>
+          </details>
+          <details class="faq__item">
+            <summary>Should I repair or replace?</summary>
+            <div class="faq__answer">
+              <p>It depends on the roof’s age, how widespread the damage is and whether matching materials are still available. If a repair is the sensible option, we’ll say so, and the estimate will show both options when it’s a close call.</p>
+            </div>
+          </details>
+          <details class="faq__item">
+            <summary>What warranty comes with a new roof?</summary>
+            <div class="faq__answer">
+              <p>Manufacturer warranties vary by product line. Your written estimate states both the manufacturer’s material warranty and our workmanship terms, so you can compare them before signing anything.</p>
+            </div>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- ESTIMATE FORM -->
+    <section class="estimate section" id="estimate" aria-labelledby="estimate-title">
+      <div class="container estimate__grid">
+        <div class="estimate__intro">
+          <p class="section-index section-index--inverse"><span>06</span> Request an inspection <span>Concept demo</span></p>
+          <h2 id="estimate-title" class="section-title">Tell us about your roof.</h2>
+          <p class="estimate__lede">Takes about two minutes. We’ll get back to you to confirm a time.</p>
+
+          <div class="estimate__next">
+            <h3>What happens next</h3>
+            <ol>
+              <li>We call or text to confirm details.</li>
+              <li>We agree an inspection time.</li>
+              <li>You get photos and a written estimate.</li>
+            </ol>
+          </div>
+
+          <p class="estimate__call">Prefer to talk? <a href="tel:+12145550147">(214) 555-0147</a></p>
+        </div>
+
+        <div class="estimate__panel">
+          <!-- Deliberately NOT a <form> element: with no form, the browser has nothing it can submit,
+               even if the script fails. See README before connecting this to a real service. -->
+          <div class="lead-form" id="lead-form" role="form" aria-labelledby="estimate-title" aria-describedby="form-demo-note">
+            <div class="demo-note demo-note--lead" id="form-demo-note">
+              <p class="demo-note__tag">Concept demo</p>
+              <p><strong>This company is fictional.</strong> This page doesn’t send or store anything you enter, so please don’t use real personal details.</p>
+            </div>
+
+            <!-- Visible by default; the script hides it only after it has started successfully. -->
+            <p class="form-unavailable" id="form-unavailable">This demonstration form isn’t available because the page script didn’t run (it needs JavaScript). Nothing can be submitted. To reach the (fictional) company, call <a href="tel:+12145550147">(214) 555-0147</a>.</p>
+
+            <!-- Fields stay disabled unless the script starts successfully. -->
+            <fieldset class="lead-form__fields" id="lead-form-fields" disabled>
+              <legend class="visually-hidden">Inspection request details</legend>
+
+              <div class="form-errors" id="form-errors" role="group" aria-labelledby="form-errors-title" tabindex="-1" hidden>
+                <h3 class="form-errors__title" id="form-errors-title">Please check the highlighted fields</h3>
+                <ul id="form-errors-list"></ul>
+              </div>
+
+              <p class="lead-form__required-note">Fields marked <span aria-hidden="true">*</span><span class="visually-hidden">with an asterisk</span> are required.</p>
+
+              <div class="field">
+                <label for="f-name">Full name <span class="req" aria-hidden="true">*</span></label>
+                <input id="f-name" name="name" type="text" autocomplete="name" required aria-describedby="f-name-error" maxlength="80">
+                <p class="field__error" id="f-name-error"></p>
+              </div>
+
+              <div class="field-row">
+                <div class="field">
+                  <label for="f-phone">Phone <span class="req" aria-hidden="true">*</span></label>
+                  <input id="f-phone" name="phone" type="tel" autocomplete="tel" inputmode="tel" required aria-describedby="f-phone-hint f-phone-error" maxlength="30">
+                  <p class="field__hint" id="f-phone-hint">10-digit US number</p>
+                  <p class="field__error" id="f-phone-error"></p>
+                </div>
+                <div class="field">
+                  <label for="f-zip">Property ZIP code <span class="req" aria-hidden="true">*</span></label>
+                  <input id="f-zip" name="zip" type="text" autocomplete="postal-code" inputmode="numeric" required aria-describedby="f-zip-error" maxlength="10">
+                  <p class="field__error" id="f-zip-error"></p>
+                </div>
+              </div>
+
+              <div class="field">
+                <label for="f-email">Email <span class="field__optional">(optional)</span></label>
+                <input id="f-email" name="email" type="email" autocomplete="email" aria-describedby="f-email-error" maxlength="120">
+                <p class="field__error" id="f-email-error"></p>
+              </div>
+
+              <div class="field">
+                <label for="f-service">What do you need? <span class="req" aria-hidden="true">*</span></label>
+                <select id="f-service" name="service" required aria-describedby="f-service-error">
+                  <option value="">Choose one</option>
+                  <option value="inspection">Roof inspection</option>
+                  <option value="storm">Hail or storm damage assessment</option>
+                  <option value="repair">Leak repair</option>
+                  <option value="replacement">Roof replacement estimate</option>
+                  <option value="impact">Impact-resistant upgrade</option>
+                  <option value="ventilation">Attic ventilation</option>
+                  <option value="unsure">Not sure yet</option>
+                </select>
+                <p class="field__error" id="f-service-error"></p>
+              </div>
+
+              <fieldset class="field field--choices" aria-describedby="f-leak-error">
+                <legend>Is water coming inside right now? <span class="req" aria-hidden="true">*</span></legend>
+                <div class="choices">
+                  <label class="choice"><input type="radio" id="f-leak-yes" name="leak" value="yes" required> Yes</label>
+                  <label class="choice"><input type="radio" name="leak" value="no"> No</label>
+                  <label class="choice"><input type="radio" name="leak" value="unsure"> Not sure</label>
+                </div>
+                <p class="field__error" id="f-leak-error"></p>
+              </fieldset>
+
+              <div class="field">
+                <label for="f-notes">Anything else we should know? <span class="field__optional">(optional)</span></label>
+                <textarea id="f-notes" name="notes" rows="4" maxlength="1000" aria-describedby="f-notes-hint"></textarea>
+                <p class="field__hint" id="f-notes-hint">For example: roof age, recent storms, or where you’ve noticed a problem.</p>
+              </div>
+
+              <button class="btn btn--primary btn--lg btn--block" type="button" id="form-submit">Request my inspection</button>
+            </fieldset>
+          </div>
+
+          <div class="form-success" id="form-success" hidden>
+            <p class="form-success__kicker">Request received (demo)</p>
+            <h3 class="form-success__title" id="form-success-title" tabindex="-1">Thanks<span id="form-success-name"></span>. Here’s what would happen next.</h3>
+            <p>On a live site, your request would go to the roofing team and someone would contact you to confirm an inspection time.</p>
+            <p class="demo-note"><strong>This is a concept demonstration.</strong> Nothing was sent or saved, and the form has been cleared.</p>
+            <button class="btn btn--ghost" type="button" id="form-reset">Start a new request</button>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container site-footer__grid">
+      <div>
+        <a class="brand brand--footer" href="#top" aria-label="Rafterfield Roofing Co., back to top">
+          <svg class="brand__mark" viewBox="0 0 40 32" aria-hidden="true" focusable="false"><use href="#brand-mark"/></svg>
+          <span class="brand__text">
+            <span class="brand__name">Rafterfield</span>
+            <span class="brand__sub">Roofing Co.</span>
+          </span>
+        </a>
+        <p class="site-footer__tagline">Residential roofing for Dallas–Fort Worth homeowners.</p>
+      </div>
+
+      <nav aria-label="Footer">
+        <ul class="site-footer__links">
+          <li><a href="#services">Services</a></li>
+          <li><a href="#process">Process</a></li>
+          <li><a href="#areas">Service areas</a></li>
+          <li><a href="#faq">FAQ</a></li>
+          <li><a href="#estimate">Request an inspection</a></li>
+        </ul>
+      </nav>
+
+      <div class="site-footer__disclaimer">
+        <p class="site-footer__label">Concept demonstration</p>
+        <p>Rafterfield Roofing Co. is a fictional company created to demonstrate landing page design. The phone number uses the 555-01xx range reserved for fictional use. No services are offered, and no information entered on this page is collected or transmitted.</p>
+        <p>Design concept by Prashq.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Mobile-only quick actions -->
+  <div class="mobile-cta is-hidden" id="mobile-cta">
+    <a class="mobile-cta__call" href="tel:+12145550147">Call</a>
+    <a class="mobile-cta__book" href="#estimate">Request an inspection</a>
+  </div>
+</body>
+</html>
